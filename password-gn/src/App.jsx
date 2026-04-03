@@ -39,18 +39,18 @@ function App() {
 
   return (
     <>
-    <div className='w-full max-w-md mx-auto shadow-md rounded-lg px-4 my-8 pl-2.5 ml-9 bg-gray-700 text-white sticky'>
+    <div className='w-full max-w-md mx-auto shadow-md rounded-lg px-4 my-8 bg-gray-700 text-white sticky'>
       <h2 className='text-white text-center my-3'>Password Genrator</h2>
       <div className='flex shadow rounded-lg overflow-hidden mb-4'>
       <input  type="text"
       value={password}
-      className='outline-non w-full py-1 px-3 bg-white text-black rounded-2xl'
+      className='outline-non w-full py-1 px-3 bg-white text-black rounded-1xl'
       placeholder='password'
       readOnly
       ref={passwordRef}
       />
 
-      <button
+      <button className='bg-blue-500'
       onClick={copyPasswordToClipboard}
       >Copy</button>
       </div>
